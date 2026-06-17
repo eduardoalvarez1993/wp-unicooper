@@ -1,0 +1,23 @@
+# === Segredos / config ===
+wp-config.php
+
+# === Dumps de banco ===
+*.sql
+banco.sql
+banco-hostinger.sql
+
+# === Arquivos pesados / lixo ===
+wp-links-opml.zip
+_old-site/
+
+# === Uploads e cache (gerados em runtime) ===
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/cache/
+wp-content/debug.log
+
+# === Logs e temporários ===
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
